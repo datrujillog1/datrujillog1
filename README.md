@@ -1,4 +1,4 @@
-# Hi! I'm Damian Alejandro Trujillo Gonzalez 👋
+# Hi, I'm Damian Alejandro Trujillo Gonzalez 👋
 
 **Biomedical Engineer | Data Analyst | Junior Data Scientist**
 
