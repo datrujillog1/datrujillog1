@@ -7,7 +7,7 @@
 ---
 
 <a name="english"></a>
-## 🇬🇧 English
+## English
 
 I'm a Biomedical Engineer interested in data analysis, machine learning, and software development. I enjoy building Python-based solutions to automate processes, extract information, and transform unstructured data into structured and useful outputs.
 
@@ -60,7 +60,7 @@ Multidisciplinary undergraduate thesis project focused on developing an integrat
 ---
 
 <a name="español"></a>
-## 🇨🇴 Español
+## Español
 
 Soy Ingeniero Biomédico con interés en análisis de datos, aprendizaje automático (Machine Learning) y desarrollo de software. Me interesa construir soluciones con Python para automatizar procesos, extraer información y transformar datos no estructurados en información organizada y útil.
 
