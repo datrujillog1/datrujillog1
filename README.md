@@ -55,7 +55,7 @@ Multidisciplinary undergraduate thesis project focused on developing an integrat
 ### Contact
 
 - Email: damiantrujillo110802@gmail.com
-- [LinkedIn](https://www.linkedin.com/in/damian-alejandro-trujillo-gonzales-655620318)
+- [LinkedIn](www.linkedin.com/in/damian-alejandro-trujillo-gonzáles-655620318)
 
 ---
 
@@ -108,7 +108,7 @@ Proyecto multidisciplinario de grado enfocado en el desarrollo de una solución 
 ### Contacto
 
 - Correo: damiantrujillo110802@gmail.com
-- [LinkedIn](https://www.linkedin.com/in/damian-alejandro-trujillo-gonzales-655620318)
+- [LinkedIn](www.linkedin.com/in/damian-alejandro-trujillo-gonzáles-655620318)
 
 ---
 
