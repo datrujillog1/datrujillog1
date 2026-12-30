@@ -2,7 +2,7 @@
 
 **Biomedical Engineer | Data Analyst | Junior Data Scientist**
 
-[🇬🇧 English](#english) | [🇨🇴 Español](#español)
+[English](#english) | [Español](#español)
 
 ---
 
