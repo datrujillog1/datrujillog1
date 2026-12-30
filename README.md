@@ -108,7 +108,7 @@ Proyecto multidisciplinario de grado enfocado en el desarrollo de una solución 
 ### Contacto
 
 - Correo: damiantrujillo110802@gmail.com
-- [LinkedIn](www.linkedin.com/in/damian-alejandro-trujillo-gonzáles-655620318/)
+- [LinkedIn](https://www.linkedin.com/in/damian-alejandro-trujillo-gonzáles-655620318/)
 
 ---
 
